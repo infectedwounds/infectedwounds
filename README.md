@@ -16,18 +16,6 @@
 
 
 
- 
-
-
-<br>
-  <div align="center">
-	  <details>
-  <summary><ins>BYI</ins></summary>
-  I am sarcastic af , so I'm gonna make comments w a rude , or mean tone. Please do note I never actually mean any of what I say in this tone ! if I ever do mean something , I *will* put /srs at the end , so if it isn't there, than you all good! (socials check still needed)<div></div>
-
-<div></div>
-
-
 
 
 
