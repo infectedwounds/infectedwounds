@@ -14,7 +14,7 @@ gonna be updated ... someday
 	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=If+you+rub+salt+into+a+wound+%2C;Of+course%2C+It+hurts%2C+It+hurts;But+rubbing+sugar+into+a+wound%2C;is+surely+going+to+hurt+to%2C;The+kindness+of+that+girl+on+my+wound;Already+hurts%2C+It+hurts+%2C;An+inferioity+complex+%2C;A+sense+of+defeat+%2C;Please+just+disappear+%2C;Because+it+makes+me+feel+so+empty!" alt="Typing SVG" /></a>
 	
 <p align="center">
-	<img width="383" height="338" alt="8094092-middle-removebg-preview" src="https://github.com/user-attachments/assets/baa04ae4-9477-4fa5-9eca-7f99876d6583" />
+	<img width="425" height="425" alt="Firefly_RemoveBackground" src="https://github.com/user-attachments/assets/3ee503f4-dd8e-4f4b-92f2-fad98e416c2a" />
 
 
 
