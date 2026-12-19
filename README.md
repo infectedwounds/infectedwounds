@@ -28,11 +28,11 @@
 
 <br>
 
-<a href="https://pronouns.cc/@Itsuka">Prns Page</a>
+<a href="https://pronouns.cc/@Itsuka">₊ ﾟPrns Page ・𓉸</a>
 　♪　
-<a href="https://itsitsuka.straw.page/">Strawpage</a>
+<a href="https://itsitsuka.straw.page/">˗ˏˋStrawpage⇢</a>
 　♪　
-<a href="https://lastseendead.atabook.org/">ATAbook</a>
+<a href="https://lastseendead.atabook.org/">₊ ﾟ⋆｡ATAbook♪₊ ﾟ</a>
 
 <br>
 
