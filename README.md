@@ -1,38 +1,19 @@
-gonna be updated ... someday 
-
-===
-
-
-<p align="center">
-<img width="35" height="35" alt="tumblr-9acd9841321285165dc9a7d458952470-2649a36d-75" src="https://github.com/user-attachments/assets/ef666e29-db52-4ae5-be0c-fe0a03e5f950" />
- <img width="600" height="40" alt="goqbmq" src="https://github.com/user-attachments/assets/a8b6068b-aa91-4bbd-a22e-229152b1d50f" /><img width="35" height="35" alt="tumblr-9acd9841321285165dc9a7d458952470-2649a36d-75" src="https://github.com/user-attachments/assets/d41830b1-fe80-4031-a125-1bb18c406748" />
-
-
-	
-
-<p align="center">
-	<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7F7F7&width=435&lines=If+you+rub+salt+into+a+wound+%2C;Of+course%2C+It+hurts%2C+It+hurts;But+rubbing+sugar+into+a+wound%2C;is+surely+going+to+hurt+to%2C;The+kindness+of+that+girl+on+my+wound;Already+hurts%2C+It+hurts+%2C;An+inferioity+complex+%2C;A+sense+of+defeat+%2C;Please+just+disappear+%2C;Because+it+makes+me+feel+so+empty!" alt="Typing SVG" /></a>
-	
-<p align="center">
-	<img width="425" height="425" alt="Firefly_RemoveBackground" src="https://github.com/user-attachments/assets/3ee503f4-dd8e-4f4b-92f2-fad98e416c2a" />
-
-
-
-
-
-
-
-
-
-
 <div align="center">
-	<details>
-  <summary><ins>PonyTown</ins></summary>
-  </p>Please DNC any of my skins unless a friends W permission , and ask for inspo , friends can use inspo for skins whenever.
-	  <p>C+H heavily enc , but please do not cover me unless we are friends.
-	  <p>Usually offtab, afk , or something else , if you do plan to int and I don't resp. Whisper me, I still may not see it though...
-	  <p>Dont come up to one of my cosplays, and start trying to RP , I'm all fine with our ponies being in the same fandom or you showing me you're also in the fandom!, but don't turn it into a RP please
-	  <p>Dont take it personally if I don't respond at all, I may just not want to, or still don't notice it ! 
+
+<a href="https://hits.sh/github.com/gaIlavich/"><img alt="Hits" src="https://hits.sh/github.com/gaIlavich.svg?label=%E2%99%AC%E2%99%A9%E2%99%AA%E2%99%A9&color=187d51&labelColor=1a1a1a"/></a>
+
+♩♪♩♬ ׂׂૢ  ! ?  ׂׂૢ ♬♩♪♩
+
+<img width="400" height="600" alt="710e82127eb02bd142691719ab70d453" src="https://github.com/user-attachments/assets/809bb53c-fdd8-4012-812b-cd4b7bde2c8f" />
+
+♩♪♩ ↺ ᴿᴱᴾᴱᴬᵀ ‖ ᴾᴬᵁˢᴱ ≫ ᴺᴱˣᵀ ˢᴼᴺᴳ
+♩♪♩
+
+<img width="99" height="56" alt="5ff8cc0b" src="https://github.com/user-attachments/assets/6d479900-2eff-4f90-99f6-3f901b6de83a" />
+<img width="97" height="57" alt="7abb6f38" src="https://github.com/user-attachments/assets/d6db43f0-3e88-4edf-86be-e8a6a95f349b" />
+<img width="99" height="56" alt="5d6542b3" src="https://github.com/user-attachments/assets/1fabb82e-0ecd-48c3-94e3-de8e57212d65" />
+<img width="99" height="65" alt="tumblr-63d157c0e6071d955e3616401c9c5cb6-84c6e9bf-100" src="https://github.com/user-attachments/assets/be7f36f5-a4d4-4001-a5e6-c72f327c8eb5" />
+<img width="99" height="53" alt="tumblr_pgef2uZbKY1xzybrpo2_100" src="https://github.com/user-attachments/assets/e22514be-9ef0-48f6-aeb8-8756763946ec" />
 
 
 
@@ -40,8 +21,23 @@ gonna be updated ... someday
 
 
 
+♪♫  ᴠᴏʟᴜᴍᴇ :        ▮▮▮▮▮▮▯▯▯ ׂׂૢ♪♫
 
 
-----
+<p>♬ links ♬</p>
 
-worlds laziest GitHub , I will never put to much effort in these things bro
+<br>
+
+<a href="https://pronouns.cc/@Itsuka">Prns Page</a>
+　♪　
+<a href="https://itsitsuka.straw.page/">Strawpage</a>
+　♪　
+<a href="https://lastseendead.atabook.org/">ATAbook</a>
+
+<br>
+
+====
+
+ <details>
+   <summary><ins>Creds!</ins></summary>
+Full creds 2 @jiuyesang , @Hanaseto_0913 , for the artwork used!
